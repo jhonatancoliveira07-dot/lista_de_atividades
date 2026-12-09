@@ -4,9 +4,6 @@
     width: 15%;
 }
 
-.ativa {
-    height: 10%;
-    background-color: blue;
-    width: 15%;
-    height: 10%;
+.caixa.ativa {
+background-color: blue;
 }

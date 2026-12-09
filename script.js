@@ -19,24 +19,20 @@ linguagens.forEach((Lingua) => {
 
 //manipulaçao html
 
+//evento 1
 
-const botao = document.querySelector("#botao")
-const h1 = document.querySelector("#h1") 
-addEventListener("click",() =>{
-   h1.textContent = "obmIL";
-  event.preventDefault();
-});
-
+const botao = document.querySelector("#botao");
+const h1 = document.querySelector("#h1");
 const limbo = document.querySelector("#limbo");
-const caixa = document.querySelector("#caixa")
+const caixa = document.querySelector(".caixa");
 
-
-limbo.addEventListener("click", (event) =>
-{
-   event.preventDefault();
-    caixa.classList.toggle("ativa");
-    
+botao.addEventListener("click",(event) =>{
+h1.textContent = "obmIL";
+event.preventDefault();
 });
 
+//evento 2
 
-  
+limbo.addEventListener("click", (event) => {
+    event.preventDefault();
+caixa.classList.toggle("ativa");});

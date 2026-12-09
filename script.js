@@ -22,19 +22,20 @@ linguagens.forEach((Lingua) => {
 
 const botao = document.querySelector("#botao")
 const h1 = document.querySelector("#h1") 
-addEventListener("click",(event) =>{
-   h1.textContent = "obmIL"
+addEventListener("click",() =>{
+   h1.textContent = "obmIL";
   event.preventDefault();
 });
 
 const limbo = document.querySelector("#limbo");
 const caixa = document.querySelector("#caixa")
-const ativa = document.querySelector("#ativa")
 
-addEventListener("click", (event) =>
+
+limbo.addEventListener("click", (event) =>
 {
-    caixa.classList.toggle("ativa")
-    event.preventDefault();
+   event.preventDefault();
+    caixa.classList.toggle("ativa");
+    
 });
 
 

@@ -19,7 +19,7 @@ linguagens.forEach((Lingua) => {
 
 //manipulaçao html
 
-//evento 1
+
 
 const botao = document.querySelector("#botao");
 const h1 = document.querySelector("#h1");
@@ -31,7 +31,10 @@ const mostrar = document.querySelector("#mostrar");
 const numeral = document.querySelector("#numeral");
 const verificar = document.querySelector("#verificar");
 const numero = document.querySelector("#numero");
-
+const lista = document.querySelector("#lista");
+const adicionar = document.querySelector("#adicionar");
+const item = document.querySelector("#item");
+const list_item = document.querySelector("#texto-item")
 
 botao.addEventListener("click",(event) =>{
 h1.textContent = "obmIL";
@@ -57,9 +60,29 @@ verificar.addEventListener("click", function(){
         numero.textContent = "Acesso Liberado";
     }
     else {
-        numero.textContent = "Acessi Negado";
+        numero.textContent = "Acessso negado";
+        
     }
 
 
 
+});
+
+adicionar.addEventListener("click", (event) => {
+
+    const tarefa = item.value;
+
+    if (tarefa !== ""){
+        const novoItem = document.createElement("li");
+        novoItem.textContent = list_item.value;
+        novoItem.classList.add("item-novo");
+        lista.appendChild(novoItem);
+
+    }
 })
+
+
+
+
+
+

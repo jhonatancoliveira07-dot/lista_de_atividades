@@ -7,3 +7,22 @@
 .caixa.ativa {
 background-color: blue;
 }
+
+
+.carta {
+  max-width: 500px;
+  padding: 20px;
+  border: 2px solid #000000;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  background-color: #335d9c;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  text-align: center;
+}
+
+.carta:hover {
+      transform: translateY(-8px);
+  box-shadow: 0 11px 28px rgba(0, 0, 0, 0.15);
+}
+
+body {background-color: rgb(18, 18, 92);}

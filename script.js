@@ -25,14 +25,25 @@ const botao = document.querySelector("#botao");
 const h1 = document.querySelector("#h1");
 const limbo = document.querySelector("#limbo");
 const caixa = document.querySelector(".caixa");
+const digitar = document.querySelector("#digitar");
+const texto = document.querySelector("#texto");
+const mostrar = document.querySelector("#mostrar");
+
 
 botao.addEventListener("click",(event) =>{
 h1.textContent = "obmIL";
 event.preventDefault();
 });
 
-//evento 2
+
 
 limbo.addEventListener("click", (event) => {
     event.preventDefault();
 caixa.classList.toggle("ativa");});
+
+mostrar.addEventListener("click", (event) => {
+    texto.textContent = digitar.value;
+    event.preventDefault();
+});
+
+

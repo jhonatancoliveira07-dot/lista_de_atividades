@@ -15,7 +15,7 @@ background-color: blue;
   border: 2px solid #000000;
   border-radius: 6px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  background-color: #335d9c;
+  background-color: #30568f;
   transition: transform 0.4s ease, box-shadow 0.4s ease;
   text-align: center;
 }

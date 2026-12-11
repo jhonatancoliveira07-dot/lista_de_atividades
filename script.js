@@ -35,6 +35,11 @@ const lista = document.querySelector("#lista");
 const adicionar = document.querySelector("#adicionar");
 const item = document.querySelector("#item");
 const list_item = document.querySelector("#texto-item")
+const label = document.querySelector("#label")
+const escrever = document.querySelector("#escrever")
+const enviar = document.querySelector("#enviar")
+const escrito = document.querySelector("#escrito")
+
 
 botao.addEventListener("click",(event) =>{
 h1.textContent = "obmIL";
@@ -81,7 +86,11 @@ adicionar.addEventListener("click", (event) => {
     }
 })
 
-
+enviar.addEventListener("click", (event) => {
+    
+     escrito.textContent = "nome escrito com sucesso";
+     event.preventDefault()
+});
 
 
 
